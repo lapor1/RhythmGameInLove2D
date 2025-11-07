@@ -104,13 +104,13 @@ function SongSelectorMenu.keypressed(key)
         gameState["menu"] = true
         gameState["songsMenu"] = false
     end
-    if (key == "up") and (nPlayers < maxPlayers) then 
+    if (key == "up") and (nPlayers < maxPlayers) then
         nPlayers = nPlayers + 1
     end
-    if (key == "down") and (nPlayers > 1) then 
+    if (key == "down") and (nPlayers > 1) then
         nPlayers = nPlayers - 1
     end
-    if (key == "return") or (key == "space") or (key == "kpenter") then 
+    if (key == "return") or (key == "space") or (key == "kpenter") then
         startNewGame()
     end
 end
