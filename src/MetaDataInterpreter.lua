@@ -62,7 +62,7 @@ local function readLineColor()
 end
 
 function MetadataInterpreter.initFile(nameFile)
-    file = assert(io.open("songs/" .. nameFile .. "/" .. nameFile .. "_metadata.lpr", "r"))
+    file = assert(io.open("src/songs/" .. nameFile .. "/" .. nameFile .. "_metadata.lpr", "r"))
 
     data = {
         name = "",

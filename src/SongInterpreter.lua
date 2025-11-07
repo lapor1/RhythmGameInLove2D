@@ -10,9 +10,9 @@ function SongInterpreter.init(musicFile, nKeys, idPlayer, multiPlayerFiles, have
     }
     
     if multiPlayerFiles and haveDiferentsPartiruesMatch then
-        self.file = assert(io.open("songs/" .. musicFile .. "/" .. musicFile .. "_p" .. idPlayer .. ".lpr", "r"))
+        self.file = assert(io.open("src/songs/" .. musicFile .. "/" .. musicFile .. "_p" .. idPlayer .. ".lpr", "r"))
     else
-        self.file = assert(io.open("songs/" .. musicFile .. "/" .. musicFile .. ".lpr", "r"))
+        self.file = assert(io.open("src/songs/" .. musicFile .. "/" .. musicFile .. ".lpr", "r"))
     end
 
     return self

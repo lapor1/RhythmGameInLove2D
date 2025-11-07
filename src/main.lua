@@ -2,6 +2,9 @@ local Button = require "Button"
 --Key = require "Key"
 local SongPlayer = require "SongPlayer"
 
+--require("src.main") -- o ajustá el require según tu estructura
+
+
 local Menu = require "Menu"
 local SongSelectorMenu = require "SongSelectorMenu"
 local Player = require "Player"
